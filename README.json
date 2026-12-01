@@ -21,7 +21,7 @@
                 "open_issues": 35,
                 "owner": "imthenachoman",
                 "repo": "How-To-Secure-A-Linux-Server",
-                "stars": 32116,
+                "stars": 32119,
                 "topics": [
                   "cc-by-sa",
                   "hardening",
@@ -51,7 +51,7 @@
                 "open_issues": 10,
                 "owner": "trimstray",
                 "repo": "the-practical-linux-hardening-guide",
-                "stars": 10932,
+                "stars": 10931,
                 "topics": [
                   "audit",
                   "centos",
@@ -383,7 +383,7 @@
                 "open_issues": 13,
                 "owner": "nsacyber",
                 "repo": "Hardware-and-Firmware-Security-Guidance",
-                "stars": 895,
+                "stars": 896,
                 "topics": [
                   "audit",
                   "cve",
@@ -434,7 +434,7 @@
                     "open_issues": 13,
                     "owner": "nuver-labs",
                     "repo": "vps-audit",
-                    "stars": 3337,
+                    "stars": 3340,
                     "topics": [
                       "auditi",
                       "bash",
@@ -508,11 +508,11 @@
                     "id": 56690366,
                     "language": "Shell",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-09T22:12:16Z",
-                    "open_issues": 10,
+                    "last_commit": "2026-11-30T22:12:39Z",
+                    "open_issues": 11,
                     "owner": "ovh",
                     "repo": "debian-cis",
-                    "stars": 1084,
+                    "stars": 1085,
                     "topics": [
                       "audit",
                       "cis",
@@ -678,13 +678,14 @@
                     "id": 751468900,
                     "language": "M4",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-15T17:24:57Z",
+                    "last_commit": "2026-12-01T13:29:25Z",
                     "open_issues": 0,
                     "owner": "cedricllorens",
                     "repo": "cawk",
                     "stars": 9,
                     "topics": [
                       "ai-coding",
+                      "arista",
                       "checker",
                       "cisco",
                       "compliance",
@@ -771,7 +772,7 @@
                     "open_issues": 22,
                     "owner": "nabla-c0d3",
                     "repo": "sslyze",
-                    "stars": 3803,
+                    "stars": 3804,
                     "topics": [
                       "heartbleed",
                       "library",
@@ -894,7 +895,7 @@
                     "open_issues": 29,
                     "owner": "arthepsy",
                     "repo": "ssh-audit",
-                    "stars": 2989,
+                    "stars": 2990,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T16:48:45.755Z"
@@ -959,8 +960,8 @@
                     "id": 17494082,
                     "language": "Python",
                     "license": "GPL-2.0",
-                    "last_commit": "2026-11-24T01:03:24Z",
-                    "open_issues": 44,
+                    "last_commit": "2026-12-01T22:47:41Z",
+                    "open_issues": 39,
                     "owner": "chipsec",
                     "repo": "chipsec",
                     "stars": 3335,
@@ -1022,7 +1023,7 @@
                     "open_issues": 28,
                     "owner": "docker",
                     "repo": "docker-bench-security",
-                    "stars": 9719,
+                    "stars": 9717,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T16:48:45.755Z"
@@ -1050,7 +1051,7 @@
                     "open_issues": 17,
                     "owner": "toniblyx",
                     "repo": "my-arsenal-of-aws-security-tools",
-                    "stars": 9542,
+                    "stars": 9543,
                     "topics": [
                       "auditing",
                       "aws-infrastructure",
@@ -1135,7 +1136,7 @@
                     "open_issues": 37,
                     "owner": "Disassembler0",
                     "repo": "Win10-Initial-Setup-Script",
-                    "stars": 4625,
+                    "stars": 4624,
                     "topics": [
                       "powershell",
                       "sysadmin",
@@ -1266,7 +1267,7 @@
                     "open_issues": 17,
                     "owner": "toniblyx",
                     "repo": "my-arsenal-of-aws-security-tools",
-                    "stars": 9542,
+                    "stars": 9543,
                     "topics": [
                       "auditing",
                       "aws-infrastructure",
@@ -1315,7 +1316,7 @@
             "open_issues": 95,
             "owner": "fabacab",
             "repo": "awesome-cybersecurity-blueteam",
-            "stars": 5688,
+            "stars": 5691,
             "topics": [
               "awesome-list",
               "blue-team",
@@ -1343,10 +1344,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-07-25T12:15:45Z",
-                "open_issues": 195,
+                "open_issues": 196,
                 "owner": "enaqx",
                 "repo": "awesome-pentest",
-                "stars": 27883,
+                "stars": 27888,
                 "topics": [
                   "awesome",
                   "awesome-list"
@@ -1370,7 +1371,7 @@
                 "open_issues": 72,
                 "owner": "carpedm20",
                 "repo": "awesome-hacking",
-                "stars": 17610,
+                "stars": 17623,
                 "topics": [
                   "awesome",
                   "hacking"
@@ -1394,7 +1395,7 @@
                 "open_issues": 440,
                 "owner": "sbilly",
                 "repo": "awesome-security",
-                "stars": 15190,
+                "stars": 15194,
                 "topics": [
                   "awesome-list",
                   "security"
@@ -1418,7 +1419,7 @@
                 "open_issues": 25,
                 "owner": "rshipp",
                 "repo": "awesome-malware-analysis",
-                "stars": 14478,
+                "stars": 14482,
                 "topics": [
                   "analysis-framework",
                   "automated-analysis",
@@ -1459,7 +1460,7 @@
                 "open_issues": 75,
                 "owner": "apsdehal",
                 "repo": "awesome-ctf",
-                "stars": 12040,
+                "stars": 12041,
                 "topics": [
                   "awesome",
                   "ctf",
@@ -1482,10 +1483,10 @@
                 "language": null,
                 "license": "Apache-2.0",
                 "last_commit": "2026-10-30T13:48:16Z",
-                "open_issues": 180,
+                "open_issues": 181,
                 "owner": "hslatman",
                 "repo": "awesome-threat-intelligence",
-                "stars": 10910,
+                "stars": 10914,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1508,10 +1509,10 @@
                 "language": "Python",
                 "license": "Artistic-2.0",
                 "last_commit": "2026-06-01T14:15:45Z",
-                "open_issues": 40,
+                "open_issues": 41,
                 "owner": "paralax",
                 "repo": "awesome-honeypots",
-                "stars": 10697,
+                "stars": 10702,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1538,7 +1539,7 @@
                 "open_issues": 1,
                 "owner": "ashishb",
                 "repo": "android-security-awesome",
-                "stars": 9870,
+                "stars": 9872,
                 "topics": [
                   "android",
                   "awesome",
@@ -1562,10 +1563,10 @@
                 "language": null,
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-26T11:28:53Z",
-                "open_issues": 123,
+                "open_issues": 125,
                 "owner": "meirwah",
                 "repo": "awesome-incident-response",
-                "stars": 9623,
+                "stars": 9625,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1630,7 +1631,7 @@
                 "open_issues": 0,
                 "owner": "joe-shenouda",
                 "repo": "awesome-cyber-skills",
-                "stars": 4826,
+                "stars": 4831,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1655,10 +1656,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-01-05T12:27:34Z",
-                "open_issues": 80,
+                "open_issues": 79,
                 "owner": "0x4D31",
                 "repo": "awesome-threat-detection",
-                "stars": 4813,
+                "stars": 4815,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1687,7 +1688,7 @@
                 "open_issues": 2,
                 "owner": "coreb1t",
                 "repo": "awesome-pentest-cheat-sheets",
-                "stars": 4404,
+                "stars": 4405,
                 "topics": [
                   "awesome",
                   "cheatsheet",
@@ -1716,7 +1717,7 @@
                 "open_issues": 6,
                 "owner": "pedramamini",
                 "repo": "awesome-yara",
-                "stars": 4330,
+                "stars": 4329,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1749,7 +1750,7 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2025-09-03T07:24:40Z",
-                "open_issues": 19,
+                "open_issues": 18,
                 "owner": "caesar0301",
                 "repo": "awesome-pcaptools",
                 "stars": 3446,
@@ -1773,7 +1774,7 @@
                 "open_issues": 4,
                 "owner": "pFarb",
                 "repo": "awesome-crypto-papers",
-                "stars": 2116,
+                "stars": 2117,
                 "topics": [
                   "applied-cryptography",
                   "awesome",
@@ -1863,7 +1864,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T15:57:30.432Z",
+    "last_updated": "2026-12-01T22:57:33.170Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome security hardening guides, tools and other resources",
@@ -1872,7 +1873,7 @@
       "language": null,
       "license": null,
       "last_commit": "2026-11-24T22:06:21Z",
-      "open_issues": 150,
+      "open_issues": 153,
       "owner": "decalage2",
       "repo": "awesome-security-hardening",
       "stars": 6629,
